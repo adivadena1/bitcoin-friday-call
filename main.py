@@ -14,7 +14,7 @@ import os
 
 LINE = (
     "BTC $46,180 on Fri Dec 18: the returning ETF bid faded Thu-Fri, so "
-    "priced-in Thu BoE/ECB and Fri BoJ hikes land with no marginal buyer underneath."
+    "largely priced-in Thu BoE/ECB and Fri BoJ hikes land with no marginal buyer underneath."
 )
 
 
